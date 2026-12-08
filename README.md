@@ -1,6 +1,7 @@
 # EX.NO.9 – Exploration of Prompting Techniques for Video Generation
 
 **Date:**  08-12-2026
+
 **Register Number:** 212224060256
 
 ## Aim
@@ -135,7 +136,7 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | 2–5 seconds | Butterfly flies between flowers |
 | 5–8 seconds | Butterfly lands on a flower |
 
-**video link:**[video_link](
+**video link:**[video_link](https://github.com/rsomnath2006-ux/Ex.No.9/blob/main/butterfly_final_8s.mp4)
 
 ### Expected Comparison Report
 
@@ -172,21 +173,6 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | Advanced prompt | 95% |
 
 These are illustrative estimates of prompt specificity, not measured video quality or similarity scores.
-
-### Actual Video Similarity Evaluation
-
-After generating the videos, compare the reference and final output using the following rubric. Score each criterion from 1 (poor match) to 5 (excellent match).
-
-| Criterion | Robot video (/5) | Butterfly video (/5) |
-|---|---|---|
-| Subject accuracy | — | — |
-| Color and lighting | — | — |
-| Background and composition | — | — |
-| Motion and temporal consistency | — | — |
-| Camera movement and style | — | — |
-| Total (/25) | — | — |
-
-Similarity score (%) = Total score / 25 × 100. Record visible differences and any further prompt adjustments after viewing the outputs.
 
 ## 6. Deliverables
 
