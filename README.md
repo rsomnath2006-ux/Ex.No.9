@@ -1,7 +1,7 @@
 # EX.NO.9 – Exploration of Prompting Techniques for Video Generation
 
-**Date:**  
-**Register Number:**
+**Date:**  08-12-2026
+**Register Number:** 212224060256
 
 ## Aim
 
@@ -26,8 +26,6 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 
 ## 2. Video 1 – Futuristic Robot Walking Through a Neon City
 
-**Original video link:** __________________
-
 ### Video Analysis
 
 | Parameter | Description |
@@ -47,13 +45,13 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 > A futuristic robot walking through a city.
 
 **Expected output:** A simple video of a robot walking through an urban environment.
-
+## video link:
 ### Refined Prompt
 
 > A futuristic metallic humanoid robot walking through a neon-lit city at night, surrounded by tall buildings, blue and purple lights, falling rain and realistic reflections on the wet road.
 
 **Expected output:** A detailed futuristic video with improved lighting, background and atmospheric effects.
-
+## video link:
 ### Final Upgraded Prompt
 
 > Create an 8-second photorealistic cinematic video of a futuristic silver metallic humanoid robot walking confidently through a cyberpunk city at night. Surround the robot with towering skyscrapers, glowing blue, purple and pink neon lights, gently falling rain and realistic reflections on the wet road.
@@ -70,13 +68,7 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | 2–5 seconds | Robot walking through rain |
 | 5–8 seconds | Cinematic close-up |
 
-### Generated Outputs
-
-| Stage | Video link |
-|---|---|
-| Basic | Add video link |
-| Refined | Add video link |
-| Advanced | Add video link |
+## video link : 
 
 ### Expected Comparison Report
 
@@ -91,8 +83,6 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | Texture | Basic | Detailed metallic surfaces |
 
 ## 3. Video 2 – Butterfly Flying Through a Flower Garden
-
-**Original video link:** __________________
 
 ### Video Analysis
 
@@ -113,13 +103,13 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 > A blue butterfly flying through a flower garden.
 
 **Expected output:** A simple video showing a butterfly flying above flowers.
-
+## Video link :
 ### Refined Prompt
 
 > A beautiful blue butterfly flying slowly through a colorful flower garden filled with pink and yellow flowers, green leaves, soft morning sunlight and a gentle breeze, with realistic wing movements.
 
 **Expected output:** A realistic nature video with improved colors, lighting and butterfly movement.
-
+## Video link:
 ### Final Upgraded Prompt
 
 > Create an 8-second photorealistic cinematic nature video of a beautiful blue butterfly flying gracefully through a colorful flower garden during early morning.
@@ -137,15 +127,7 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | 0–2 seconds | Butterfly enters the garden |
 | 2–5 seconds | Butterfly flies between flowers |
 | 5–8 seconds | Butterfly lands on a flower |
-
-### Generated Outputs
-
-| Stage | Video link |
-|---|---|
-| Basic | Add video link |
-| Refined | Add video link |
-| Advanced | Add video link |
-
+## video link:
 ### Expected Comparison Report
 
 | Parameter | Basic prompt | Advanced prompt |
@@ -158,24 +140,8 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | Camera movement | Unspecified | Macro tracking shot |
 | Realism | Moderate target | High target |
 
-## 4. Flowchart
 
-```mermaid
-flowchart TD
-    A([Start]) --> B[Select Reference Video]
-    B --> C[Analyze Visual Elements and Motion]
-    C --> D[Create Basic Prompt]
-    D --> E[Generate Video]
-    E --> F[Analyze Generated Output]
-    F --> G{Required Quality Achieved?}
-    G -->|No| H[Refine and Upgrade Prompt]
-    H --> E
-    G -->|Yes| I[Save Final Video]
-    I --> J[Prepare Comparison Report]
-    J --> K([Stop])
-```
-
-## 5. Comparison of Prompting Techniques
+## 4. Comparison of Prompting Techniques
 
 | Evaluation criteria | Basic | Refined | Advanced |
 |---|---|---|---|
@@ -188,7 +154,7 @@ flowchart TD
 | Texture details | Low | Medium | High |
 | Expected video quality | Basic | Good | Excellent target |
 
-## 6. Performance Evaluation
+## 5. Performance Evaluation
 
 | Prompt type | Illustrative score |
 |---|---:|
@@ -213,7 +179,7 @@ After generating the videos, compare the reference and final output using the fo
 
 Similarity score (%) = Total score / 25 × 100. Record visible differences and any further prompt adjustments after viewing the outputs.
 
-## 7. Deliverables
+## 6. Deliverables
 
 - [ ] Original futuristic robot video
 - [ ] AI-generated futuristic robot video
@@ -223,7 +189,7 @@ Similarity score (%) = Total score / 25 × 100. Record visible differences and a
 - [ ] Completed video comparison report
 - [ ] Generated output screenshots
 
-## 8. Conclusion
+## 7. Conclusion
 
 Text-to-video generation tools provide an effective method for creating realistic and creative videos using natural language prompts. Advanced prompting techniques provide greater control over subject movement, lighting, textures, background and camera angles. This experiment demonstrates the importance of prompt refinement in aiming for high-quality cinematic videos for practical and creative applications.
 
@@ -231,4 +197,3 @@ Text-to-video generation tools provide an effective method for creating realisti
 
 Thus, different prompting techniques for video generation were explored, and basic, refined and advanced prompts were successfully developed for futuristic robot and butterfly videos.
 
-**Note:** The two examples are proposed video concepts. Original videos were not provided. Actual generation, video comparison and similarity testing remain to be completed using the selected video-generation tool. Add video links and screenshots after completing those steps.
