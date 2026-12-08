@@ -45,13 +45,17 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 > A futuristic robot walking through a city.
 
 **Expected output:** A simple video of a robot walking through an urban environment.
-## video link:
+
+**video link:** [video_link](https://github.com/rsomnath2006-ux/Ex.No.9/blob/main/Basic%20prompt%20robot.mp4)
+
 ### Refined Prompt
 
 > A futuristic metallic humanoid robot walking through a neon-lit city at night, surrounded by tall buildings, blue and purple lights, falling rain and realistic reflections on the wet road.
 
 **Expected output:** A detailed futuristic video with improved lighting, background and atmospheric effects.
-## video link:
+
+ **video link:** [video_link](https://github.com/rsomnath2006-ux/Ex.No.9/blob/main/Refined%20prompt%20robot.mp4)
+ 
 ### Final Upgraded Prompt
 
 > Create an 8-second photorealistic cinematic video of a futuristic silver metallic humanoid robot walking confidently through a cyberpunk city at night. Surround the robot with towering skyscrapers, glowing blue, purple and pink neon lights, gently falling rain and realistic reflections on the wet road.
@@ -68,7 +72,7 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | 2–5 seconds | Robot walking through rain |
 | 5–8 seconds | Cinematic close-up |
 
-## video link : 
+**video link:** [Video_link](https://github.com/rsomnath2006-ux/Ex.No.9/blob/main/Final%20prompt%20robot.mp4) 
 
 ### Expected Comparison Report
 
@@ -103,13 +107,16 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 > A blue butterfly flying through a flower garden.
 
 **Expected output:** A simple video showing a butterfly flying above flowers.
-## Video link :
+
+**Video link :**[Video_link](https://github.com/rsomnath2006-ux/Ex.No.9/blob/main/Basic%20butterfly.mp4)
+
 ### Refined Prompt
 
 > A beautiful blue butterfly flying slowly through a colorful flower garden filled with pink and yellow flowers, green leaves, soft morning sunlight and a gentle breeze, with realistic wing movements.
 
 **Expected output:** A realistic nature video with improved colors, lighting and butterfly movement.
-## Video link:
+
+**Video link:**[video_link](https://github.com/rsomnath2006-ux/Ex.No.9/blob/main/butterfly_refinedmp4.mp4)
 ### Final Upgraded Prompt
 
 > Create an 8-second photorealistic cinematic nature video of a beautiful blue butterfly flying gracefully through a colorful flower garden during early morning.
@@ -127,7 +134,9 @@ To demonstrate the ability of text-to-video generation tools to reproduce videos
 | 0–2 seconds | Butterfly enters the garden |
 | 2–5 seconds | Butterfly flies between flowers |
 | 5–8 seconds | Butterfly lands on a flower |
-## video link:
+
+**video link:**[video_link](
+
 ### Expected Comparison Report
 
 | Parameter | Basic prompt | Advanced prompt |
